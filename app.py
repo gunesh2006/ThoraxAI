@@ -581,7 +581,7 @@ with st.expander("Model 1 — Custom CNN Performance"):
     try:
         show_model_performance(
             "Custom CNN Training Performance",
-            "assets\scratch_history.json"
+            "assets/scratch_history.json"
         )
 
     except Exception as e:
